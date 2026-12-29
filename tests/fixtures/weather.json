@@ -1,0 +1,29 @@
+{
+    "latitude": 40.710335,
+    "longitude": -73.99308,
+    "generationtime_ms": 0.049114227294921875,
+    "utc_offset_seconds": -18000,
+    "timezone": "America/New_York",
+    "timezone_abbreviation": "GMT-5",
+    "elevation": 32.0,
+    "hourly_units": {
+        "time": "iso8601",
+        "temperature_2m": "°C",
+        "precipitation": "mm",
+        "wind_speed_10m": "km/h"
+    },
+    "hourly": {
+        "time": [
+            "2026-12-28T00:00"
+        ],
+        "temperature_2m": [
+            6.3
+        ],
+        "precipitation": [
+            1.10
+        ],
+        "wind_speed_10m": [
+            12.6
+        ]
+    }
+}
