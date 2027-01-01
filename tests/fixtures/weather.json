@@ -7,14 +7,14 @@
     "timezone_abbreviation": "GMT-5",
     "elevation": 32.0,
     "hourly_units": {
-        "time": "iso8601",
+        "time": "unixtime",
         "temperature_2m": "°C",
         "precipitation": "mm",
         "wind_speed_10m": "km/h"
     },
     "hourly": {
         "time": [
-            "2026-12-28T00:00"
+            1798434000
         ],
         "temperature_2m": [
             6.3

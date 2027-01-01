@@ -2,7 +2,11 @@ import requests
 
 
 def fetch_weather():
-    """Fetch the weather data from the Open-Meteo API."""
+    """Fetch hourly NYC weather from Open-Meteo.
+
+    Returns:
+        Hourly temperature_2m in °C, precipitation in mm, and wind_speed_10m in km/h.
+    """
     response = requests.get(
         "https://api.open-meteo.com/v1/forecast",
         params={
@@ -12,6 +16,7 @@ def fetch_weather():
             "past_days": 1,
             "forecast_days": 2,
             "timezone": "America/New_York",
+            "timeformat": "unixtime",
         },
         timeout=10,
     )
